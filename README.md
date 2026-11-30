@@ -1,11 +1,14 @@
 # 🤖 ByteBuddy – Your Friendly AI Companion
 
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://chandana-achar-buddybyte-chatbot-lhdxkg.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.30%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-3.5%20Flash--Lite-8E75B2?logo=google-gemini&logoColor=white)](https://ai.google.dev/)
+[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-Flash--Lite-8E75B2?logo=google-gemini&logoColor=white)](https://ai.google.dev/)
 [![LangChain](https://img.shields.io/badge/LangChain-Orchestration-1C3C3C?logo=langchain&logoColor=white)](https://www.langchain.com/)
 
-ByteBuddy is an intelligent, witty AI chatbot crafted with **Streamlit**, **LangChain**, and **Google Gemini (`gemini-3.5-flash-lite`)**. Featuring a modern, custom dark-themed UI and persistent multi-turn conversational memory, ByteBuddy pairs conversational wit and humor with fast, helpful responses.
+> 🚀 **Live Demo:** Try ByteBuddy directly in your browser: [**chandana-achar-buddybyte-chatbot-lhdxkg.streamlit.app**](https://chandana-achar-buddybyte-chatbot-lhdxkg.streamlit.app/)
+
+ByteBuddy is an intelligent, witty AI chatbot crafted with **Streamlit**, **LangChain**, and **Google Gemini**. Featuring a modern, custom dark-themed UI and persistent multi-turn conversational memory, ByteBuddy pairs conversational wit and humor with fast, helpful responses.
 
 ---
 
