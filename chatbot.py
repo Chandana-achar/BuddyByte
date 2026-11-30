@@ -1,3 +1,4 @@
+import os
 import streamlit as st
 from dotenv import load_dotenv
 from langchain.messages import AIMessage, HumanMessage, SystemMessage
@@ -5,14 +6,31 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 
 load_dotenv()
 
-model = ChatGoogleGenerativeAI(
-    model="gemini-3.5-flash-lite"
-)
+# Retrieve API key from environment (.env) or Streamlit Cloud secrets
+api_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
+if not api_key and hasattr(st, "secrets"):
+    api_key = st.secrets.get("GOOGLE_API_KEY") or st.secrets.get("GEMINI_API_KEY")
 
 st.set_page_config(
     page_title="ByteBuddy",
     page_icon="🤖",
     layout="centered"
+)
+
+if not api_key:
+    st.error(
+        "🔑 **Google Gemini API Key is missing!**\n\n"
+        "- **Locally:** Add `GOOGLE_API_KEY=your_key` or `GEMINI_API_KEY=your_key` to your `.env` file.\n"
+        "- **Streamlit Cloud:** Go to **Manage app** > **Settings** > **Secrets** and add:\n"
+        "  ```toml\n"
+        "  GOOGLE_API_KEY = \"your_gemini_api_key_here\"\n"
+        "  ```"
+    )
+    st.stop()
+
+model = ChatGoogleGenerativeAI(
+    model="gemini-2.5-flash-lite",
+    google_api_key=api_key
 )
 
 st.markdown("""
