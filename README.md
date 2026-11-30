@@ -14,6 +14,7 @@ ByteBuddy is an intelligent, witty AI chatbot crafted with **Streamlit**, **Lang
 
 ## 📑 Table of Contents
 
+- [🌐 Live Demo](#-live-demo)
 - [Overview](#-overview)
 - [Project Preview](#-project-preview)
 - [Key Features](#-key-features)
@@ -28,6 +29,18 @@ ByteBuddy is an intelligent, witty AI chatbot crafted with **Streamlit**, **Lang
 - [Contributing](#-contributing)
 - [License](#-license)
 - [Author](#-author)
+
+---
+
+## 🌐 Live Demo
+
+You can try out ByteBuddy directly without any local installation:
+
+👉 **[Launch ByteBuddy on Streamlit Cloud](https://chandana-achar-buddybyte-chatbot-lhdxkg.streamlit.app/)**
+
+```text
+https://chandana-achar-buddybyte-chatbot-lhdxkg.streamlit.app/
+```
 
 ---
 
